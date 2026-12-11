@@ -1,0 +1,36 @@
+name: Record checkpoints
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: record-checkpoints
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check published history
+        run: node scripts/verify.mjs
+      - name: Check the live log and record new checkpoints
+        run: node scripts/update.mjs
+      - name: Commit
+        run: |
+          git add checkpoints status.json
+          if git diff --cached --quiet; then echo "Nothing to record."; exit 0; fi
+          size=$(node -p 'require("./status.json").treeSize')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record checkpoint ${size}"
+          git push

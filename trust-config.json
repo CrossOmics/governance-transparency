@@ -1,0 +1,20 @@
+{
+  "logId": "crossomics-27293f12-3b1a-4e05-b6a7-1cf36d53a1e5",
+  "keyId": "log-000c982d-6962-45a9-acde-497e34423d21",
+  "publicKey": {
+    "x": "8v2hTz0Ma3D5ln3tHbXPoerBg_pjGSCTVTo4fSLbeo8",
+    "crv": "Ed25519",
+    "kty": "OKP"
+  },
+  "signatureType": "service",
+  "emergency": {
+    "keyId": "receipt-b19b77eb-8700-4053-a72b-4840f46ea1f0",
+    "publicKey": {
+      "x": "bLHJydQythf1p6_arAwzHei0wFAOV_DmWY4pTAJoZJY",
+      "crv": "Ed25519",
+      "kty": "OKP"
+    },
+    "registrationSignature": "kGbYxyI1FEH//XtIfMUoygXDzhYORUEDbzRCdSMNp9F3AGruV6klZ61nW8g5EwOfL1sfoYc3Lv1sOtsc2RjVCg==",
+    "registeredBy": "log-000c982d-6962-45a9-acde-497e34423d21"
+  }
+}

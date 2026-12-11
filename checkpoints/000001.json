@@ -1,0 +1,13 @@
+{
+  "body": {
+    "keyId": "log-000c982d-6962-45a9-acde-497e34423d21",
+    "logId": "crossomics-27293f12-3b1a-4e05-b6a7-1cf36d53a1e5",
+    "rootHash": "57c42159625b5c158b97cde3ef29e89fa9a57583f981862ed94bdb0849f56e99",
+    "treeSize": 1,
+    "stateHash": "e1cedeb78c1c673ba787210cb5a5e0787c7acad2002a2e54999171325a00e494",
+    "recordedAt": "2026-11-24T03:53:05.709Z",
+    "lastEventHash": "e673e22237270dc673c0f22cfeddb0a4a5f969bf137c48951084309044ecdb54",
+    "previousCheckpointHash": null
+  },
+  "signature": "5wsCVOYzVBbBL6VqGOd0JyWUmpCNYtjiEPPGfW1+7pKhKEYboBR2xncDrIss+o2LNu8L7eBF9EBtiZ10vVLdAA=="
+}
