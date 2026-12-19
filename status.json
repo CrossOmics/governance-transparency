@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-18T05:29:45.920Z",
+  "checkedAt": "2026-12-19T12:19:34.583Z",
   "service": "https://www.cross-omics.com",
   "logId": "crossomics-27293f12-3b1a-4e05-b6a7-1cf36d53a1e5",
   "keyId": "log-000c982d-6962-45a9-acde-497e34423d21",
-  "treeSize": 8,
-  "rootHash": "b405d0efb159fce4be4bafe47cf8eafd89cc8edbaca5db0e2c1cbabc1cf2a3ba",
-  "checkpoints": 8
+  "treeSize": 9,
+  "rootHash": "303dd4fa61009f942408c0d4498c46786cf4c09b8d72d9f993bee2ceacf3487e",
+  "checkpoints": 9
 }
